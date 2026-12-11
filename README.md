@@ -41,7 +41,6 @@ Everything I ship leans toward **zero cloud accounts**, **minimal dependencies**
 
 ### Gaming & Open Source
 
-- [**bo1z-boost**](https://github.com/Auxxed/bo1z-boost) — Linux WebGPU launcher, native-resolution unlocker, persistent keybind seeder, and local remix loader for Black Ops 1 Zombies
 - [**omacom/omarchy-pkgs#5125**](https://github.com/omacom/omarchy-pkgs/pull/5125) — Upstream Linux packaging fix for `epic-games-launcher-bin` WebKitGTK VP8 alt-ref trailer corruption
 
 ---
